@@ -1,6 +1,6 @@
 Name:           ocaml-findlib
 Version:        1.8.1
-Release:        27%{?dist}
+Release:        28%{?dist}
 Summary:        Objective CAML package manager and build helper
 License:        BSD
 
@@ -99,6 +99,10 @@ make install \
 
 
 %changelog
+* Fri Mar 11 2022 Richard W.M. Jones <rjones@redhat.com> - 1.8.1-28
+- Rebuild for EPEL
+resolves: rhbz#2060850
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 1.8.1-27
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
